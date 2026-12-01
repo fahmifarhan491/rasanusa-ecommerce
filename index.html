@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RasaNusa menghadirkan makanan ringan tradisional khas Indonesia: keripik pisang, keripik singkong, keripik ubi, keripik tempe, keripik pisang cokelat, dan keripik buah.">
+  <title>RasaNusa — Rasa Tradisional, Kelezatan yang Tak Terlupakan</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Sticky Glass Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#beranda" class="brand" data-nav-target="beranda" aria-label="RasaNusa Beranda">
+        <div class="brand-logo-wrap">
+          <img src="logo.png" alt="Logo RasaNusa" class="brand-logo">
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">RasaNusa</span>
+          <span class="brand-tag">Snack Nusantara</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="#beranda" class="nav-link active" data-nav-target="beranda">Beranda</a>
+        <a href="#produk" class="nav-link" data-nav-target="produk">Produk</a>
+        <a href="#tentang" class="nav-link" data-nav-target="tentang">Tentang Kami</a>
+        <a href="#kontak" class="nav-link" data-nav-target="kontak">Kontak</a>
+      </nav>
+
+      <div class="navbar-actions">
+        <button type="button" class="btn btn-soft btn-orders" id="openOrdersBtn" aria-label="Buka Riwayat Pemesanan">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+            <rect x="9" y="3" width="6" height="4"></rect>
+            <path d="M9 12h6M9 16h4"></path>
+          </svg>
+          <span class="action-text">Pesanan</span>
+          <span class="badge badge-soft" id="ordersBadge">0</span>
+        </button>
+
+        <button type="button" class="btn btn-yellow btn-cart" id="openCartBtn" aria-label="Buka Keranjang Belanja">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="action-text">Keranjang</span>
+          <span class="badge badge-white" id="cartBadge">0</span>
+        </button>
+
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka Menu Navigasi" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="container mobile-menu-inner">
+        <a href="#beranda" class="mobile-nav-link active" data-nav-target="beranda">Beranda</a>
+        <a href="#produk" class="mobile-nav-link" data-nav-target="produk">Produk</a>
+        <a href="#tentang" class="mobile-nav-link" data-nav-target="tentang">Tentang Kami</a>
+        <a href="#kontak" class="mobile-nav-link" data-nav-target="kontak">Kontak</a>
+        <button type="button" class="btn btn-soft btn-full" id="mobileOrdersBtn">
+          Riwayat Pemesanan (<span id="mobileOrdersBadge">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION: TOURISM EDITORIAL YELLOW & WHITE EXPERIENCE -->
+    <section id="beranda" class="hero-section">
+      <!-- Floating Decorative Elements -->
+      <div class="hero-deco hero-deco-circle-1" aria-hidden="true"></div>
+      <div class="hero-deco hero-deco-circle-2" aria-hidden="true"></div>
+      <div class="hero-deco hero-deco-ring" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-editorial-grid">
+          <div class="hero-editorial-copy reveal">
+            <div class="hero-kicker">
+              <span class="kicker-line"></span>
+              <span class="kicker-text">Jelajah Cita Rasa Nusantara</span>
+            </div>
+
+            <h1 class="hero-title">Rasa Tradisional, Kelezatan yang Tak Terlupakan.</h1>
+
+            <p class="hero-desc">
+              RasaNusa menghadirkan makanan ringan tradisional khas Indonesia.
+            </p>
+
+            <div class="hero-actions">
+              <button type="button" class="btn btn-white btn-lg" id="heroShopBtn">
+                Jelajahi Produk
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"></path>
+                </svg>
+              </button>
+              <button type="button" class="btn btn-glass btn-lg" id="heroCategoriesBtn">Lihat Katalog</button>
+            </div>
+
+            <div class="hero-highlights">
+              <div class="highlight-pill">
+                <span class="highlight-num">06</span>
+                <span class="highlight-label">Kategori Camilan Pilihan</span>
+              </div>
+              <div class="highlight-pill">
+                <span class="highlight-num">3</span>
+                <span class="highlight-label">Ukuran Kemasan Praktis</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="hero-banner-frame">
+              <img src="banner.png" alt="RasaNusa Snack Nusantara" class="hero-banner-img">
+            </div>
+
+            <div class="hero-float-card hero-float-top">
+              <span class="float-dot"></span>
+              <div>
+                <strong>Sajian Tradisional</strong>
+                <span>Renyah &amp; Autentik</span>
+              </div>
+            </div>
+
+            <div class="hero-float-card hero-float-bottom">
+              <img src="logo.png" alt="" class="float-mini-logo" aria-hidden="true">
+              <div>
+                <strong>RasaNusa</strong>
+                <span>Khas Indonesia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Promo Strip -->
+        <div class="promo-strip reveal">
+          <div class="promo-strip-tag">PILIHAN NUSANTARA</div>
+          <div class="promo-strip-body">
+            <h2 class="promo-strip-title">Temukan Paket Camilan Favorit Keluarga — 100g, 250g &amp; 500g</h2>
+            <p class="promo-strip-text">Pesan langsung dengan rincian transparan dan konfirmasi cepat melalui WhatsApp.</p>
+          </div>
+          <button type="button" class="btn btn-yellow" id="promoFilterBtn">Lihat Produk Unggulan</button>
+        </div>
+      </div>
+
+      <!-- Curved Architectural Wave -->
+      <div class="hero-curve" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+          <path d="M0,36 C360,76 1080,-8 1440,38 L1440,72 L0,72 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- KATEGORI PRODUK: ASYMMETRICAL DESTINATION GALLERY -->
+    <section id="kategori" class="categories-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <span class="section-eyebrow">Destinasi Rasa</span>
+            <h2 class="section-title">Galeri Kategori Camilan Nusantara</h2>
+          </div>
+          <button type="button" class="btn btn-outline" id="viewAllFromCatBtn">Lihat Seluruh Produk</button>
+        </div>
+
+        <div class="categories-gallery" id="categoriesGrid">
+          <!-- Rendered dynamically from products.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUK UNGGULAN -->
+    <section id="unggulan" class="featured-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <span class="section-eyebrow">Kurasi Terbaik</span>
+            <h2 class="section-title">Produk Unggulan RasaNusa</h2>
+          </div>
+          <button type="button" class="btn btn-yellow" id="viewAllFromFeaturedBtn">Lihat Seluruh Produk</button>
+        </div>
+
+        <div class="product-grid" id="featuredGrid">
+          <!-- Rendered dynamically from products.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- KATALOG PRODUK: EDITORIAL PRODUCT GALLERY -->
+    <section id="produk" class="catalog-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <span class="section-eyebrow">Koleksi Lengkap</span>
+            <h2 class="section-title">Katalog Produk RasaNusa</h2>
+          </div>
+          <div class="catalog-count" id="catalogCount">Menampilkan 12 produk</div>
+        </div>
+
+        <!-- Search & Filter Toolbar -->
+        <div class="catalog-toolbar reveal">
+          <div class="toolbar-search">
+            <label for="searchInput" class="sr-only">Cari produk</label>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input type="search" id="searchInput" class="form-input" placeholder="Cari keripik pisang, singkong, tempe, atau rasa...">
+          </div>
+
+          <div class="toolbar-controls">
+            <div class="control-group">
+              <label for="categoryFilter" class="control-label">Kategori</label>
+              <select id="categoryFilter" class="form-select">
+                <option value="all">Semua Kategori</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <label for="productFilter" class="control-label">Filter Produk</label>
+              <select id="productFilter" class="form-select">
+                <option value="all">Semua Produk</option>
+                <option value="featured">Produk Unggulan</option>
+                <option value="sweet">Varian Manis</option>
+                <option value="savory">Varian Gurih</option>
+                <option value="instock">Stok Tersedia (&gt; 15)</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <label for="sortSelect" class="control-label">Urutkan</label>
+              <select id="sortSelect" class="form-select">
+                <option value="default">Urutan Default</option>
+                <option value="price-asc">Harga Terendah</option>
+                <option value="price-desc">Harga Tertinggi</option>
+                <option value="name-asc">Nama A - Z</option>
+              </select>
+            </div>
+
+            <button type="button" class="btn btn-outline" id="resetFilterBtn">Reset Filter</button>
+          </div>
+        </div>
+
+        <!-- Category Quick Tabs -->
+        <div class="category-tabs reveal" id="categoryTabs" role="tablist" aria-label="Filter Kategori Cepat">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="catalogGrid">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <div class="empty-catalog hidden" id="emptyCatalog">
+          <p>Tidak ada produk yang sesuai dengan pencarian atau filter Anda.</p>
+          <button type="button" class="btn btn-yellow" id="emptyResetBtn">Tampilkan Semua Produk</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG KAMI: EDITORIAL SECTION -->
+    <section id="tentang" class="about-section">
+      <div class="container">
+        <div class="about-editorial reveal">
+          <div class="about-visual-panel">
+            <div class="about-visual-card">
+              <img src="logo.png" alt="Logo RasaNusa" class="about-logo">
+              <div class="about-brand-caption">
+                <strong>RasaNusa</strong>
+                <span>Snack Tradisional Indonesia</span>
+              </div>
+            </div>
+            <div class="about-mini-gallery">
+              <img src="produk_1.png" alt="Keripik Pisang RasaNusa" loading="lazy">
+              <img src="produk_3.png" alt="Keripik Ubi RasaNusa" loading="lazy">
+              <img src="produk_5.png" alt="Keripik Pisang Cokelat RasaNusa" loading="lazy">
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-eyebrow">Tentang Kami</span>
+            <h2 class="section-title">Cerita di Balik Setiap Keping Renyah</h2>
+            <p class="about-text">
+              RasaNusa merupakan sebuah usaha mikro kecil dan menengah (UMKM) fiktif yang menjual makanan ringan tradisional khas Indonesia. Usaha ini memproduksi keripik pisang, keripik singkong, dan aneka kue kering.
+            </p>
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <span class="pillar-num">01</span>
+                <h3>Cita Rasa Lokal</h3>
+                <p>Menghadirkan kelezatan camilan tradisional Indonesia dalam kemasan modern.</p>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">02</span>
+                <h3>Pilihan Beragam</h3>
+                <p>Enam kategori keripik pilihan dengan ukuran 100g, 250g, dan 500g.</p>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">03</span>
+                <h3>Pemesanan Mudah</h3>
+                <p>Ringkasan belanja jelas dan terhubung langsung dengan WhatsApp usaha.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="contact-section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <span class="section-eyebrow">Hubungi Kami</span>
+            <h2 class="section-title">Terhubung dengan RasaNusa</h2>
+            <p class="contact-desc">Untuk informasi produk dan pemesanan camilan tradisional RasaNusa, silakan hubungi kontak resmi di bawah ini.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label">WhatsApp</span>
+                <strong class="contact-value">+62 821-8912-2546</strong>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Instagram</span>
+                <strong class="contact-value">RasaNusa</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta">
+            <a href="https://wa.me/6282189122546?text=Halo%20RasaNusa%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20camilan%20RasaNusa." target="_blank" rel="noopener noreferrer" class="btn btn-yellow btn-lg" id="contactWaBtn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              Hubungi Kami
+            </a>
+            <button type="button" class="btn btn-outline btn-lg" id="contactOrderHistoryBtn">Lihat Riwayat Pesanan</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: WARM PRIMARY YELLOW -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-head">
+            <img src="logo.png" alt="Logo RasaNusa" class="footer-logo">
+            <span class="footer-brand-name">RasaNusa</span>
+          </div>
+          <p class="footer-tagline">Rasa Tradisional, Kelezatan yang Tak Terlupakan. Camilan khas Indonesia dalam tampilan modern.</p>
+        </div>
+
+        <div class="footer-nav">
+          <h3 class="footer-heading">Navigasi</h3>
+          <a href="#beranda" data-nav-target="beranda">Beranda</a>
+          <a href="#produk" data-nav-target="produk">Produk</a>
+          <a href="#tentang" data-nav-target="tentang">Tentang Kami</a>
+          <a href="#kontak" data-nav-target="kontak">Kontak</a>
+        </div>
+
+        <div class="footer-nav">
+          <h3 class="footer-heading">Layanan Pelanggan</h3>
+          <button type="button" class="footer-link-btn" id="footerCartBtn">Keranjang Belanja</button>
+          <button type="button" class="footer-link-btn" id="footerOrdersBtn">Riwayat Pemesanan</button>
+          <a href="https://wa.me/6282189122546" target="_blank" rel="noopener noreferrer">WhatsApp: +62 821-8912-2546</a>
+          <span>Instagram: RasaNusa</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 RasaNusa. Prototipe Website E-Commerce UMKM.</p>
+        <button type="button" class="team-trigger-btn" id="openTeamBtn">
+          <strong>Kelompok 3 | Sistem Informasi Manajemen</strong>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DRAWER & MODAL OVERLAY -->
+  <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
+
+  <!-- MODAL 1: DETAIL PRODUK (Centered Fade & Scale Modal, Side-by-Side Photo + Info) -->
+  <aside class="drawer modal-dialog modal-detail" id="productDetailDrawer" role="dialog" aria-modal="true" aria-labelledby="detailDrawerTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="detailDrawerTitle">Detail Produk</h2>
+      <button type="button" class="btn btn-icon drawer-close" data-close-drawer aria-label="Tutup Detail Produk">&times;</button>
+    </div>
+    <div class="drawer-body" id="productDetailContent">
+      <!-- Populated dynamically -->
+    </div>
+  </aside>
+
+  <!-- DRAWER 2: KERANJANG BELANJA (Left-to-Right Drawer) -->
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="cartDrawerTitle">Keranjang Belanja</h2>
+      <button type="button" class="btn btn-icon drawer-close" data-close-drawer aria-label="Tutup Keranjang">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartDrawerBody">
+      <!-- Populated dynamically -->
+    </div>
+    <div class="drawer-footer" id="cartDrawerFooter">
+      <!-- Populated dynamically -->
+    </div>
+  </aside>
+
+  <!-- DRAWER 3: CHECKOUT (Left-to-Right Drawer) -->
+  <aside class="drawer drawer-wide" id="checkoutDrawer" role="dialog" aria-modal="true" aria-labelledby="checkoutDrawerTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="checkoutDrawerTitle">Checkout Pesanan</h2>
+      <button type="button" class="btn btn-icon drawer-close" data-close-drawer aria-label="Tutup Checkout">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <form id="checkoutForm" class="checkout-form" novalidate>
+        <div class="checkout-section">
+          <h3 class="checkout-subtitle">Data Pengiriman</h3>
+
+          <div class="form-grid">
+            <div class="form-group form-group-full">
+              <label for="custName" class="form-label">Nama Lengkap <span class="req">*</span></label>
+              <input type="text" id="custName" name="custName" class="form-input" placeholder="Masukkan nama lengkap" required>
+              <span class="field-error" id="err-custName"></span>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="custPhone" class="form-label">Nomor WhatsApp <span class="req">*</span></label>
+              <input type="tel" id="custPhone" name="custPhone" class="form-input" placeholder="Contoh: 081234567890" required>
+              <span class="field-error" id="err-custPhone"></span>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="custAddress" class="form-label">Alamat Lengkap <span class="req">*</span></label>
+              <textarea id="custAddress" name="custAddress" class="form-input form-textarea" rows="2" placeholder="Nama jalan, nomor rumah, RT/RW, patokan" required></textarea>
+              <span class="field-error" id="err-custAddress"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="custDistrict" class="form-label">Kecamatan <span class="req">*</span></label>
+              <input type="text" id="custDistrict" name="custDistrict" class="form-input" placeholder="Kecamatan" required>
+              <span class="field-error" id="err-custDistrict"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="custCity" class="form-label">Kota/Kabupaten <span class="req">*</span></label>
+              <input type="text" id="custCity" name="custCity" class="form-input" placeholder="Kota / Kabupaten" required>
+              <span class="field-error" id="err-custCity"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="custProvince" class="form-label">Provinsi <span class="req">*</span></label>
+              <input type="text" id="custProvince" name="custProvince" class="form-input" placeholder="Provinsi" required>
+              <span class="field-error" id="err-custProvince"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="custPostal" class="form-label">Kode Pos <span class="req">*</span></label>
+              <input type="text" id="custPostal" name="custPostal" class="form-input" maxlength="5" inputmode="numeric" placeholder="5 digit kode pos" required>
+              <span class="field-error" id="err-custPostal"></span>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="custNotes" class="form-label">Catatan Pesanan</label>
+              <textarea id="custNotes" name="custNotes" class="form-input form-textarea" rows="2" placeholder="Opsional: contoh rasa tambahan atau jam pengiriman"></textarea>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="shippingMethod" class="form-label">Pilihan Pengiriman <span class="req">*</span></label>
+              <select id="shippingMethod" name="shippingMethod" class="form-select" required>
+                <option value="">-- Pilih Metode Pengiriman --</option>
+                <option value="hemat" data-cost="10000" data-label="Pengiriman Hemat (4-6 Hari)">Pengiriman Hemat (4-6 Hari) — Rp 10.000</option>
+                <option value="reguler" data-cost="15000" data-label="Pengiriman Reguler (2-4 Hari)">Pengiriman Reguler (2-4 Hari) — Rp 15.000</option>
+                <option value="kilat" data-cost="28000" data-label="Pengiriman Kilat / Ekspres (1 Hari)">Pengiriman Kilat / Ekspres (1 Hari) — Rp 28.000</option>
+                <option value="lokal" data-cost="5000" data-label="Kurir Lokal UMKM (Area Sekitar)">Kurir Lokal UMKM (Area Sekitar) — Rp 5.000</option>
+              </select>
+              <span class="field-error" id="err-shippingMethod"></span>
+              <p class="shipping-note">Catatan: Biaya pengiriman di atas merupakan estimasi simulasi prototipe.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="checkout-section">
+          <h3 class="checkout-subtitle">Ringkasan Pesanan</h3>
+          <div id="checkoutSummaryItems" class="checkout-items">
+            <!-- Populated dynamically -->
+          </div>
+          <div class="checkout-totals" id="checkoutTotals">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <div class="checkout-actions">
+          <button type="button" class="btn btn-outline" id="backToCartBtn">Kembali ke Keranjang</button>
+          <button type="submit" class="btn btn-yellow" id="placeOrderBtn">Pesan Sekarang</button>
+        </div>
+      </form>
+    </div>
+  </aside>
+
+  <!-- DRAWER 4: PEMESANAN / RIWAYAT PESANAN (Left-to-Right Drawer) -->
+  <aside class="drawer drawer-wide" id="ordersDrawer" role="dialog" aria-modal="true" aria-labelledby="ordersDrawerTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="ordersDrawerTitle">Riwayat Pemesanan</h2>
+      <button type="button" class="btn btn-icon drawer-close" data-close-drawer aria-label="Tutup Riwayat Pemesanan">&times;</button>
+    </div>
+    <div class="drawer-body" id="ordersDrawerBody">
+      <!-- Populated dynamically -->
+    </div>
+  </aside>
+
+  <!-- MODAL 5: INFORMASI KELOMPOK 3 (Centered Fade & Scale Modal) -->
+  <aside class="drawer modal-dialog modal-team" id="teamDrawer" role="dialog" aria-modal="true" aria-labelledby="teamDrawerTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="teamDrawerTitle">Informasi Kelompok</h2>
+      <button type="button" class="btn btn-icon drawer-close" data-close-drawer aria-label="Tutup Informasi Kelompok">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="team-card">
+        <span class="team-course">Sistem Informasi Manajemen</span>
+        <h3 class="team-heading">KELOMPOK KELAS #3</h3>
+        <ul class="team-list">
+          <li class="team-member">
+            <span class="member-name">Aisyah</span>
+            <span class="member-nim">2402361201089</span>
+          </li>
+          <li class="team-member">
+            <span class="member-name">Cerin</span>
+            <span class="member-nim">2402361201077</span>
+          </li>
+          <li class="team-member">
+            <span class="member-name">Leoni</span>
+            <span class="member-nim">2402361201097</span>
+          </li>
+          <li class="team-member">
+            <span class="member-name">Rivaldo Tiwa</span>
+            <span class="member-nim">2402361201088</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (ordered, compatible with file:// and Live Server) -->
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/modal.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/checkout.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
